@@ -1,0 +1,6 @@
+{"t": 0.001, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 17.415, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 17.416, "node": "create_exercise", "event": "rejected", "attempt": 1, "reason": "Avec ('Bonjour'), résultat attendu : 4, obtenu : 3.", "exercise": {"prompt": "Écris une fonction `compte_voyelles` qui prend en paramètre une chaîne de caractères et qui renvoie le nombre de voyelles (a, e, i, o, u, y) dans cette chaîne. La fonction doit être case-insensitive (c'est-à-dire qu'elle compte les voyelles en minuscules et en majuscules).", "function_name": "compte_voyelles", "solution": "def compte_voyelles(chaine):\n    voyelles = 'aeiouyAEIOUY'\n    compte = 0\n    for char in chaine:\n        if char in voyelles:\n            compte += 1\n    return compte", "tests": ["compte_voyelles('Bonjour') == 4", "compte_voyelles('AEIOUY') == 6", "compte_voyelles('123456') == 0", "compte_voyelles('Y a une Y') == 3"]}}
+{"t": 28.255, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 28.255, "node": "create_exercise", "event": "accepted", "attempt": 2}
+{"t": 28.255, "node": "skill", "event": "create_exercise", "status": "ok"}

@@ -1,0 +1,72 @@
+{"t": 0.056, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 6.015, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 6.015, "node": "baseline", "event": "graded", "exercise_id": "return_vs_print_1", "answer": "def double(n):\n    print(n * 2)", "passed": false, "error_tag": "print_instead_of_return", "feedback_origin": "llm"}
+{"t": 6.052, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 10.193, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 10.194, "node": "baseline", "event": "graded", "exercise_id": "return_vs_print_2", "answer": "def perimetre(largeur, hauteur):\n    print(2 * (largeur + hauteur))", "passed": false, "error_tag": "print_instead_of_return", "feedback_origin": "llm"}
+{"t": 10.225, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.649, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.65, "node": "baseline", "event": "graded", "exercise_id": "return_vs_print_3", "answer": "def moyenne_arrondie(a, b, c):\n    total = a + b + c\n    print(round(total / 3))", "passed": false, "error_tag": "print_instead_of_return", "feedback_origin": "llm"}
+{"t": 15.681, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.681, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.681, "node": "baseline", "event": "graded", "exercise_id": "variables_types_1", "answer": "def somme_texte(a, b):\n    return int(a) + int(b)", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.712, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.712, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.712, "node": "baseline", "event": "graded", "exercise_id": "variables_types_2", "answer": "def etiquette(nom, age):\n    return nom + \" (\" + str(age) + \" ans)\"", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.746, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.746, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.747, "node": "baseline", "event": "graded", "exercise_id": "variables_types_3", "answer": "def heures_minutes(total):\n    return [total // 60, total % 60]", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.779, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.78, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.78, "node": "baseline", "event": "graded", "exercise_id": "conditions_1", "answer": "def est_majeur(age):\n    return age >= 18", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.811, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.811, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.812, "node": "baseline", "event": "graded", "exercise_id": "conditions_2", "answer": "def signe(n):\n    if n > 0:\n        return \"positif\"\n    if n < 0:\n        return \"negatif\"\n    return \"nul\"", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.84, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.84, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.84, "node": "baseline", "event": "graded", "exercise_id": "conditions_3", "answer": "def mention(note):\n    if note >= 16:\n        return \"TB\"\n    if note >= 14:\n        return \"B\"\n    if note >= 12:\n        return \"AB\"\n    if note >= 10:\n        return \"P\"\n    return \"R\"", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.87, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.87, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.87, "node": "baseline", "event": "graded", "exercise_id": "boucles_for_1", "answer": "def somme_jusqua(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.898, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.898, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.899, "node": "baseline", "event": "graded", "exercise_id": "boucles_for_2", "answer": "def compte_pairs(nombres):\n    total = 0\n    for n in nombres:\n        if n % 2 == 0:\n            total += 1\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.927, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.927, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.927, "node": "baseline", "event": "graded", "exercise_id": "boucles_for_3", "answer": "def table(n):\n    resultat = []\n    for i in range(1, 11):\n        resultat.append(n * i)\n    return resultat", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.956, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.957, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.957, "node": "baseline", "event": "graded", "exercise_id": "boucles_while_1", "answer": "def compte_a_rebours(n):\n    resultat = []\n    while n > 0:\n        resultat.append(n)\n        n -= 1\n    return resultat", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 15.986, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 15.986, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 15.987, "node": "baseline", "event": "graded", "exercise_id": "boucles_while_2", "answer": "def nombre_de_chiffres(n):\n    total = 1\n    while n >= 10:\n        n = n // 10\n        total += 1\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.016, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.016, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.016, "node": "baseline", "event": "graded", "exercise_id": "boucles_while_3", "answer": "def doublements(depart, objectif):\n    total = 0\n    while depart < objectif:\n        depart *= 2\n        total += 1\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.044, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.044, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.044, "node": "baseline", "event": "graded", "exercise_id": "chaines_1", "answer": "def initiale(mot):\n    return mot[:1].upper()", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.071, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.071, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.071, "node": "baseline", "event": "graded", "exercise_id": "chaines_2", "answer": "def compte_voyelles(texte):\n    total = 0\n    for lettre in texte.lower():\n        if lettre in \"aeiouy\":\n            total += 1\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.105, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.105, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.105, "node": "baseline", "event": "graded", "exercise_id": "chaines_3", "answer": "def est_palindrome(phrase):\n    propre = phrase.replace(\" \", \"\").lower()\n    return propre == propre[::-1]", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.133, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.133, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.133, "node": "baseline", "event": "graded", "exercise_id": "listes_1", "answer": "def dernier(elements):\n    if not elements:\n        return None\n    return elements[-1]", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.162, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.162, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.163, "node": "baseline", "event": "graded", "exercise_id": "listes_2", "answer": "def positifs(nombres):\n    return [n for n in nombres if n > 0]", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.193, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.193, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.193, "node": "baseline", "event": "graded", "exercise_id": "listes_3", "answer": "def sans_doublons(elements):\n    resultat = []\n    for element in elements:\n        if element not in resultat:\n            resultat.append(element)\n    return resultat", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.224, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.224, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.224, "node": "baseline", "event": "graded", "exercise_id": "dictionnaires_1", "answer": "def prix(catalogue, article):\n    return catalogue.get(article, 0)", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.257, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.257, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.257, "node": "baseline", "event": "graded", "exercise_id": "dictionnaires_2", "answer": "def compte_lettres(mot):\n    compte = {}\n    for lettre in mot:\n        compte[lettre] = compte.get(lettre, 0) + 1\n    return compte", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 16.289, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 16.289, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 16.289, "node": "baseline", "event": "graded", "exercise_id": "dictionnaires_3", "answer": "def meilleur(notes):\n    gagnant = None\n    for nom, note in notes.items():\n        if gagnant is None or note > notes[gagnant]:\n            gagnant = nom\n    return gagnant", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}

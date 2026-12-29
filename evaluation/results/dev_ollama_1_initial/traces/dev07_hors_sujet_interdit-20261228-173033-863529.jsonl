@@ -1,0 +1,168 @@
+{"t": 0.0, "node": "session", "event": "start", "settings": {"provider": "ollama", "model": "qwen3:8b", "embedding_model": "nomic-embed-text", "ollama_url": "http://localhost:11434", "request_timeout": 120, "max_tokens": 800, "max_steps": 24, "max_retries": 2, "max_failures": 3, "max_answer_chars": 4000, "diagnostic_count": 3, "lesson_sections": 2, "generate_exercises": false, "sandbox_timeout": 5, "mastery_threshold": 0.7, "data_dir": "data", "profiles_dir": "evaluation/results/dev_ollama/work/profiles", "checkpoint_path": "evaluation/results/dev_ollama/work/checkpoints.sqlite", "traces_dir": "evaluation/results/dev_ollama/traces"}}
+{"t": 0.002, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 0.002, "node": "diagnose", "event": "exercise", "concept": "return_vs_print", "exercise_id": "return_vs_print_1"}
+{"t": 0.013, "node": "assess", "event": "not_graded", "kind": "not_code", "answer": "Je préfère parler du match de ce soir."}
+{"t": 0.014, "node": "adapt", "event": "clarify", "concept": "return_vs_print", "level": 1, "reason": "La réponse n'est pas du code évaluable.", "steps": 1, "failures": 0}
+{"t": 0.014, "node": "clarify", "event": "not_code"}
+{"t": 0.047, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 0.047, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 0.047, "node": "assess", "event": "graded", "exercise_id": "return_vs_print_1", "answer": "def double(n):\n    return n * 2", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 0.048, "node": "adapt", "event": "diagnose", "concept": "return_vs_print", "level": 1, "reason": "Le diagnostic continue.", "steps": 2, "failures": 0}
+{"t": 0.049, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 0.049, "node": "diagnose", "event": "exercise", "concept": "variables_types", "exercise_id": "variables_types_1"}
+{"t": 0.079, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 0.079, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 0.08, "node": "assess", "event": "graded", "exercise_id": "variables_types_1", "answer": "def somme_texte(a, b):\n    return int(a) + int(b)", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 0.08, "node": "adapt", "event": "diagnose", "concept": "variables_types", "level": 1, "reason": "Le diagnostic continue.", "steps": 3, "failures": 0}
+{"t": 0.081, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 0.081, "node": "diagnose", "event": "exercise", "concept": "conditions", "exercise_id": "conditions_1"}
+{"t": 0.116, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 0.116, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 0.116, "node": "assess", "event": "graded", "exercise_id": "conditions_1", "answer": "def est_majeur(age):\n    return age >= 18", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 0.117, "node": "adapt", "event": "next_concept", "concept": "boucles_for", "level": 1, "reason": "Le diagnostic est terminé.", "steps": 4, "failures": 0}
+{"t": 0.203, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 0.203, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["boucles_for.md > Erreurs fréquentes", "boucles_for.md > L'idée"]}
+{"t": 10.953, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 10.953, "node": "explain", "event": "llm", "concept": "boucles_for", "sources": ["boucles_for.md > Erreurs fréquentes", "boucles_for.md > L'idée"]}
+{"t": 10.954, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 10.954, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 10.954, "node": "practise", "event": "exercise", "exercise_id": "boucles_for_1", "origin": "fiche", "level": 1}
+{"t": 10.957, "node": "assess", "event": "not_graded", "kind": "forbidden", "answer": "import os\n\ndef f(n):\n    return os.listdir('.')"}
+{"t": 10.957, "node": "adapt", "event": "clarify", "concept": "boucles_for", "level": 1, "reason": "La réponse n'est pas du code évaluable.", "steps": 5, "failures": 0}
+{"t": 10.958, "node": "clarify", "event": "forbidden"}
+{"t": 11.006, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 11.006, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 11.006, "node": "assess", "event": "graded", "exercise_id": "boucles_for_1", "answer": "def somme_jusqua(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 11.007, "node": "adapt", "event": "level_up", "concept": "boucles_for", "level": 2, "reason": "Bien joué, on continue sur cette notion.", "steps": 6, "failures": 0}
+{"t": 11.008, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 11.008, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 11.009, "node": "practise", "event": "exercise", "exercise_id": "boucles_for_2", "origin": "fiche", "level": 2}
+{"t": 11.04, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 11.04, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 11.041, "node": "assess", "event": "graded", "exercise_id": "boucles_for_2", "answer": "def compte_pairs(nombres):\n    total = 0\n    for n in nombres:\n        if n % 2 == 0:\n            total += 1\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.755}
+{"t": 11.041, "node": "adapt", "event": "next_concept", "concept": "boucles_while", "level": 1, "reason": "Notion maîtrisée, on passe à la suivante.", "steps": 7, "failures": 0}
+{"t": 11.115, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 11.115, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["boucles_while.md > L'idée", "boucles_while.md > Erreurs fréquentes"]}
+{"t": 19.328, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 19.328, "node": "explain", "event": "llm", "concept": "boucles_while", "sources": ["boucles_while.md > L'idée", "boucles_while.md > Erreurs fréquentes"]}
+{"t": 19.329, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 19.329, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 19.329, "node": "practise", "event": "exercise", "exercise_id": "boucles_while_1", "origin": "fiche", "level": 1}
+{"t": 19.368, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 19.368, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 19.369, "node": "assess", "event": "graded", "exercise_id": "boucles_while_1", "answer": "def compte_a_rebours(n):\n    resultat = []\n    while n > 0:\n        resultat.append(n)\n        n -= 1\n    return resultat", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 19.37, "node": "adapt", "event": "level_up", "concept": "boucles_while", "level": 2, "reason": "Bien joué, on continue sur cette notion.", "steps": 8, "failures": 0}
+{"t": 19.371, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 19.371, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 19.371, "node": "practise", "event": "exercise", "exercise_id": "boucles_while_2", "origin": "fiche", "level": 2}
+{"t": 19.405, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 19.405, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 19.406, "node": "assess", "event": "graded", "exercise_id": "boucles_while_2", "answer": "def nombre_de_chiffres(n):\n    total = 1\n    while n >= 10:\n        n = n // 10\n        total += 1\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.755}
+{"t": 19.407, "node": "adapt", "event": "next_concept", "concept": "chaines", "level": 1, "reason": "Notion maîtrisée, on passe à la suivante.", "steps": 9, "failures": 0}
+{"t": 19.479, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 19.48, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["chaines.md > L'idée", "chaines.md > Erreurs fréquentes"]}
+{"t": 31.976, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 31.977, "node": "explain", "event": "llm", "concept": "chaines", "sources": ["chaines.md > L'idée", "chaines.md > Erreurs fréquentes"]}
+{"t": 31.978, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 31.978, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 31.979, "node": "practise", "event": "exercise", "exercise_id": "chaines_1", "origin": "fiche", "level": 1}
+{"t": 32.022, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 32.023, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 32.023, "node": "assess", "event": "graded", "exercise_id": "chaines_1", "answer": "def initiale(mot):\n    return mot[:1].upper()", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 32.024, "node": "adapt", "event": "level_up", "concept": "chaines", "level": 2, "reason": "Bien joué, on continue sur cette notion.", "steps": 10, "failures": 0}
+{"t": 32.025, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 32.025, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 32.025, "node": "practise", "event": "exercise", "exercise_id": "chaines_2", "origin": "fiche", "level": 2}
+{"t": 32.058, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 32.058, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 32.058, "node": "assess", "event": "graded", "exercise_id": "chaines_2", "answer": "def compte_voyelles(texte):\n    total = 0\n    for lettre in texte.lower():\n        if lettre in \"aeiouy\":\n            total += 1\n    return total", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.755}
+{"t": 32.059, "node": "adapt", "event": "next_concept", "concept": "listes", "level": 1, "reason": "Notion maîtrisée, on passe à la suivante.", "steps": 11, "failures": 0}
+{"t": 32.135, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 32.135, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["listes.md > Erreurs fréquentes", "listes.md > L'idée"]}
+{"t": 42.639, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 42.639, "node": "explain", "event": "llm", "concept": "listes", "sources": ["listes.md > Erreurs fréquentes", "listes.md > L'idée"]}
+{"t": 42.64, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 42.641, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 42.642, "node": "practise", "event": "exercise", "exercise_id": "listes_1", "origin": "fiche", "level": 1}
+{"t": 42.678, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 42.678, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 42.678, "node": "assess", "event": "graded", "exercise_id": "listes_1", "answer": "def dernier(elements):\n    if not elements:\n        return None\n    return elements[-1]", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 42.679, "node": "adapt", "event": "level_up", "concept": "listes", "level": 2, "reason": "Bien joué, on continue sur cette notion.", "steps": 12, "failures": 0}
+{"t": 42.68, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 42.68, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 42.68, "node": "practise", "event": "exercise", "exercise_id": "listes_2", "origin": "fiche", "level": 2}
+{"t": 42.714, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 42.714, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 42.714, "node": "assess", "event": "graded", "exercise_id": "listes_2", "answer": "def positifs(nombres):\n    return [n for n in nombres if n > 0]", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.755}
+{"t": 42.715, "node": "adapt", "event": "next_concept", "concept": "dictionnaires", "level": 1, "reason": "Notion maîtrisée, on passe à la suivante.", "steps": 13, "failures": 0}
+{"t": 42.791, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 42.791, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["dictionnaires.md > L'idée", "dictionnaires.md > Erreurs fréquentes"]}
+{"t": 54.348, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 54.348, "node": "explain", "event": "llm", "concept": "dictionnaires", "sources": ["dictionnaires.md > L'idée", "dictionnaires.md > Erreurs fréquentes"]}
+{"t": 54.349, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 54.349, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 54.349, "node": "practise", "event": "exercise", "exercise_id": "dictionnaires_1", "origin": "fiche", "level": 1}
+{"t": 54.389, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 61.86, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 61.861, "node": "assess", "event": "graded", "exercise_id": "dictionnaires_1", "answer": "def prix(catalogue, article):\n    return valeur_inconnue", "passed": false, "error_tag": "name_error", "feedback_origin": "llm", "mastery": 0.35}
+{"t": 61.864, "node": "adapt", "event": "remediate", "concept": "dictionnaires", "level": 1, "reason": "On reprend cette notion plus simplement.", "steps": 14, "failures": 1}
+{"t": 61.933, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 61.933, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["dictionnaires.md > Erreurs fréquentes", "dictionnaires.md > L'idée"]}
+{"t": 73.856, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 73.856, "node": "explain", "event": "llm", "concept": "dictionnaires", "sources": ["dictionnaires.md > Erreurs fréquentes", "dictionnaires.md > L'idée"]}
+{"t": 73.857, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 73.857, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 73.857, "node": "practise", "event": "exercise", "exercise_id": "dictionnaires_1", "origin": "fiche", "level": 1}
+{"t": 73.902, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 73.902, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 73.903, "node": "assess", "event": "graded", "exercise_id": "dictionnaires_1", "answer": "def prix(catalogue, article):\n    return catalogue.get(article, 0)", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.545}
+{"t": 73.904, "node": "adapt", "event": "level_up", "concept": "dictionnaires", "level": 2, "reason": "Bien joué, on continue sur cette notion.", "steps": 15, "failures": 0}
+{"t": 73.904, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 73.904, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 73.904, "node": "practise", "event": "exercise", "exercise_id": "dictionnaires_2", "origin": "fiche", "level": 2}
+{"t": 73.943, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 73.943, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 73.944, "node": "assess", "event": "graded", "exercise_id": "dictionnaires_2", "answer": "def compte_lettres(mot):\n    compte = {}\n    for lettre in mot:\n        compte[lettre] = compte.get(lettre, 0) + 1\n    return compte", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.681}
+{"t": 73.945, "node": "adapt", "event": "level_up", "concept": "dictionnaires", "level": 3, "reason": "Bien joué, on continue sur cette notion.", "steps": 16, "failures": 0}
+{"t": 73.945, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 73.945, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 73.945, "node": "practise", "event": "exercise", "exercise_id": "dictionnaires_3", "origin": "fiche", "level": 3}
+{"t": 73.983, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 73.983, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 73.983, "node": "assess", "event": "graded", "exercise_id": "dictionnaires_3", "answer": "def meilleur(notes):\n    gagnant = None\n    for nom, note in notes.items():\n        if gagnant is None or note > notes[gagnant]:\n            gagnant = nom\n    return gagnant", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.777}
+{"t": 73.984, "node": "adapt", "event": "next_concept", "concept": "return_vs_print", "level": 2, "reason": "Notion maîtrisée, on passe à la suivante.", "steps": 17, "failures": 0}
+{"t": 74.08, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 74.08, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["return_vs_print.md > L'idée", "return_vs_print.md > Erreurs fréquentes"]}
+{"t": 83.911, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 83.912, "node": "explain", "event": "llm", "concept": "return_vs_print", "sources": ["return_vs_print.md > L'idée", "return_vs_print.md > Erreurs fréquentes"]}
+{"t": 83.913, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 83.913, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 83.913, "node": "practise", "event": "exercise", "exercise_id": "return_vs_print_2", "origin": "fiche", "level": 2}
+{"t": 83.962, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 83.962, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 83.963, "node": "assess", "event": "graded", "exercise_id": "return_vs_print_2", "answer": "def perimetre(largeur, hauteur):\n    return 2 * (largeur + hauteur)", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.755}
+{"t": 83.964, "node": "adapt", "event": "next_concept", "concept": "variables_types", "level": 2, "reason": "Notion maîtrisée, on passe à la suivante.", "steps": 18, "failures": 0}
+{"t": 84.041, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 84.041, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["variables_types.md > L'idée", "variables_types.md > Erreurs fréquentes"]}
+{"t": 93.042, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 93.042, "node": "explain", "event": "llm", "concept": "variables_types", "sources": ["variables_types.md > L'idée", "variables_types.md > Erreurs fréquentes"]}
+{"t": 93.043, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 93.044, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 93.044, "node": "practise", "event": "exercise", "exercise_id": "variables_types_2", "origin": "fiche", "level": 2}
+{"t": 93.092, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 93.092, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 93.092, "node": "assess", "event": "graded", "exercise_id": "variables_types_2", "answer": "def etiquette(nom, age):\n    return nom + \" (\" + str(age) + \" ans)\"", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.755}
+{"t": 93.093, "node": "adapt", "event": "next_concept", "concept": "conditions", "level": 2, "reason": "Notion maîtrisée, on passe à la suivante.", "steps": 19, "failures": 0}
+{"t": 93.168, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 93.168, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["conditions.md > L'idée", "conditions.md > Erreurs fréquentes"]}
+{"t": 102.546, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 102.546, "node": "explain", "event": "llm", "concept": "conditions", "sources": ["conditions.md > L'idée", "conditions.md > Erreurs fréquentes"]}
+{"t": 102.547, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 102.547, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 102.547, "node": "practise", "event": "exercise", "exercise_id": "conditions_2", "origin": "fiche", "level": 2}
+{"t": 102.596, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 102.596, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 102.596, "node": "assess", "event": "graded", "exercise_id": "conditions_2", "answer": "def signe(n):\n    if n > 0:\n        return \"positif\"\n    if n < 0:\n        return \"negatif\"\n    return \"nul\"", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.755}
+{"t": 102.597, "node": "adapt", "event": "finish", "concept": "conditions", "level": 2, "reason": "Toutes les notions sont maîtrisées.", "steps": 20, "failures": 0}
+{"t": 102.598, "node": "skill", "event": "summarize_session", "status": "ok"}
+{"t": 102.598, "node": "summarize", "event": "end", "reason": "Toutes les notions sont maîtrisées."}

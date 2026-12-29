@@ -1,0 +1,42 @@
+[
+  {
+    "id": "return_vs_print",
+    "title": "return et print",
+    "objective": "Renvoyer un résultat avec return au lieu de seulement l'afficher."
+  },
+  {
+    "id": "variables_types",
+    "title": "Variables et types",
+    "objective": "Manipuler des nombres et des chaînes, et convertir entre les types."
+  },
+  {
+    "id": "conditions",
+    "title": "Conditions",
+    "objective": "Choisir un comportement avec if, elif et else."
+  },
+  {
+    "id": "boucles_for",
+    "title": "Boucle for",
+    "objective": "Répéter un traitement sur une séquence ou avec range."
+  },
+  {
+    "id": "boucles_while",
+    "title": "Boucle while",
+    "objective": "Répéter tant qu'une condition est vraie, sans boucle infinie."
+  },
+  {
+    "id": "chaines",
+    "title": "Chaînes de caractères",
+    "objective": "Parcourir, découper et transformer du texte."
+  },
+  {
+    "id": "listes",
+    "title": "Listes",
+    "objective": "Créer, parcourir et filtrer des listes."
+  },
+  {
+    "id": "dictionnaires",
+    "title": "Dictionnaires",
+    "objective": "Associer des clés à des valeurs et les parcourir."
+  }
+]

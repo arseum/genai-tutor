@@ -1,0 +1,820 @@
+[
+  {
+    "id": "return_vs_print_1",
+    "concept": "return_vs_print",
+    "level": 1,
+    "prompt": "Écris une fonction double(n) qui renvoie le double de n.",
+    "function_name": "double",
+    "starter": "def double(n):\n    ",
+    "tests": [
+      {
+        "args": [
+          2
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          -3
+        ],
+        "expected": -6
+      }
+    ],
+    "solution": "def double(n):\n    return n * 2"
+  },
+  {
+    "id": "return_vs_print_2",
+    "concept": "return_vs_print",
+    "level": 2,
+    "prompt": "Écris une fonction perimetre(largeur, hauteur) qui renvoie le périmètre d'un rectangle.",
+    "function_name": "perimetre",
+    "starter": "def perimetre(largeur, hauteur):\n    ",
+    "tests": [
+      {
+        "args": [
+          2,
+          3
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          1,
+          1
+        ],
+        "expected": 4
+      },
+      {
+        "args": [
+          0,
+          5
+        ],
+        "expected": 10
+      }
+    ],
+    "solution": "def perimetre(largeur, hauteur):\n    return 2 * (largeur + hauteur)"
+  },
+  {
+    "id": "return_vs_print_3",
+    "concept": "return_vs_print",
+    "level": 3,
+    "prompt": "Écris une fonction moyenne_arrondie(a, b, c) qui renvoie la moyenne des trois nombres, arrondie à l'entier avec round.",
+    "function_name": "moyenne_arrondie",
+    "starter": "def moyenne_arrondie(a, b, c):\n    ",
+    "tests": [
+      {
+        "args": [
+          3,
+          3,
+          3
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          1,
+          2,
+          4
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          10,
+          11,
+          11
+        ],
+        "expected": 11
+      }
+    ],
+    "solution": "def moyenne_arrondie(a, b, c):\n    total = a + b + c\n    return round(total / 3)"
+  },
+  {
+    "id": "variables_types_1",
+    "concept": "variables_types",
+    "level": 1,
+    "prompt": "Écris une fonction somme_texte(a, b) qui reçoit deux nombres sous forme de texte, par exemple '2' et '3', et renvoie leur somme en entier.",
+    "function_name": "somme_texte",
+    "starter": "def somme_texte(a, b):\n    ",
+    "tests": [
+      {
+        "args": [
+          "2",
+          "3"
+        ],
+        "expected": 5
+      },
+      {
+        "args": [
+          "10",
+          "0"
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          "-4",
+          "1"
+        ],
+        "expected": -3
+      }
+    ],
+    "solution": "def somme_texte(a, b):\n    return int(a) + int(b)"
+  },
+  {
+    "id": "variables_types_2",
+    "concept": "variables_types",
+    "level": 2,
+    "prompt": "Écris une fonction etiquette(nom, age) qui renvoie le texte 'nom (age ans)', par exemple 'Lina (20 ans)'.",
+    "function_name": "etiquette",
+    "starter": "def etiquette(nom, age):\n    ",
+    "tests": [
+      {
+        "args": [
+          "Lina",
+          20
+        ],
+        "expected": "Lina (20 ans)"
+      },
+      {
+        "args": [
+          "Sam",
+          7
+        ],
+        "expected": "Sam (7 ans)"
+      }
+    ],
+    "solution": "def etiquette(nom, age):\n    return nom + \" (\" + str(age) + \" ans)\""
+  },
+  {
+    "id": "variables_types_3",
+    "concept": "variables_types",
+    "level": 3,
+    "prompt": "Écris une fonction heures_minutes(total) qui convertit un nombre de minutes en liste [heures, minutes].",
+    "function_name": "heures_minutes",
+    "starter": "def heures_minutes(total):\n    ",
+    "tests": [
+      {
+        "args": [
+          130
+        ],
+        "expected": [
+          2,
+          10
+        ]
+      },
+      {
+        "args": [
+          45
+        ],
+        "expected": [
+          0,
+          45
+        ]
+      },
+      {
+        "args": [
+          60
+        ],
+        "expected": [
+          1,
+          0
+        ]
+      }
+    ],
+    "solution": "def heures_minutes(total):\n    return [total // 60, total % 60]"
+  },
+  {
+    "id": "conditions_1",
+    "concept": "conditions",
+    "level": 1,
+    "prompt": "Écris une fonction est_majeur(age) qui renvoie True si age vaut au moins 18, sinon False.",
+    "function_name": "est_majeur",
+    "starter": "def est_majeur(age):\n    ",
+    "tests": [
+      {
+        "args": [
+          18
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          17
+        ],
+        "expected": false
+      },
+      {
+        "args": [
+          40
+        ],
+        "expected": true
+      }
+    ],
+    "solution": "def est_majeur(age):\n    return age >= 18"
+  },
+  {
+    "id": "conditions_2",
+    "concept": "conditions",
+    "level": 2,
+    "prompt": "Écris une fonction signe(n) qui renvoie 'positif', 'negatif' ou 'nul'.",
+    "function_name": "signe",
+    "starter": "def signe(n):\n    ",
+    "tests": [
+      {
+        "args": [
+          5
+        ],
+        "expected": "positif"
+      },
+      {
+        "args": [
+          -1
+        ],
+        "expected": "negatif"
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": "nul"
+      }
+    ],
+    "solution": "def signe(n):\n    if n > 0:\n        return \"positif\"\n    if n < 0:\n        return \"negatif\"\n    return \"nul\""
+  },
+  {
+    "id": "conditions_3",
+    "concept": "conditions",
+    "level": 3,
+    "prompt": "Écris une fonction mention(note) qui renvoie 'TB' à partir de 16, 'B' à partir de 14, 'AB' à partir de 12, 'P' à partir de 10, et 'R' sinon.",
+    "function_name": "mention",
+    "starter": "def mention(note):\n    ",
+    "tests": [
+      {
+        "args": [
+          18
+        ],
+        "expected": "TB"
+      },
+      {
+        "args": [
+          16
+        ],
+        "expected": "TB"
+      },
+      {
+        "args": [
+          14
+        ],
+        "expected": "B"
+      },
+      {
+        "args": [
+          12
+        ],
+        "expected": "AB"
+      },
+      {
+        "args": [
+          10
+        ],
+        "expected": "P"
+      },
+      {
+        "args": [
+          9
+        ],
+        "expected": "R"
+      }
+    ],
+    "solution": "def mention(note):\n    if note >= 16:\n        return \"TB\"\n    if note >= 14:\n        return \"B\"\n    if note >= 12:\n        return \"AB\"\n    if note >= 10:\n        return \"P\"\n    return \"R\""
+  },
+  {
+    "id": "boucles_for_1",
+    "concept": "boucles_for",
+    "level": 1,
+    "prompt": "Avec une boucle for, écris une fonction somme_jusqua(n) qui renvoie 1 + 2 + ... + n.",
+    "function_name": "somme_jusqua",
+    "starter": "def somme_jusqua(n):\n    ",
+    "tests": [
+      {
+        "args": [
+          1
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          4
+        ],
+        "expected": 10
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": 0
+      }
+    ],
+    "solution": "def somme_jusqua(n):\n    total = 0\n    for i in range(1, n + 1):\n        total += i\n    return total"
+  },
+  {
+    "id": "boucles_for_2",
+    "concept": "boucles_for",
+    "level": 2,
+    "prompt": "Écris une fonction compte_pairs(nombres) qui renvoie combien de nombres de la liste sont pairs.",
+    "function_name": "compte_pairs",
+    "starter": "def compte_pairs(nombres):\n    ",
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          [
+            5,
+            7
+          ]
+        ],
+        "expected": 0
+      }
+    ],
+    "solution": "def compte_pairs(nombres):\n    total = 0\n    for n in nombres:\n        if n % 2 == 0:\n            total += 1\n    return total"
+  },
+  {
+    "id": "boucles_for_3",
+    "concept": "boucles_for",
+    "level": 3,
+    "prompt": "Écris une fonction table(n) qui renvoie la liste des 10 premiers multiples de n, de n à 10 * n.",
+    "function_name": "table",
+    "starter": "def table(n):\n    ",
+    "tests": [
+      {
+        "args": [
+          2
+        ],
+        "expected": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ]
+      },
+      {
+        "args": [
+          5
+        ],
+        "expected": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50
+        ]
+      }
+    ],
+    "solution": "def table(n):\n    resultat = []\n    for i in range(1, 11):\n        resultat.append(n * i)\n    return resultat"
+  },
+  {
+    "id": "boucles_while_1",
+    "concept": "boucles_while",
+    "level": 1,
+    "prompt": "Avec une boucle while, écris une fonction compte_a_rebours(n) qui renvoie la liste [n, n-1, ..., 1].",
+    "function_name": "compte_a_rebours",
+    "starter": "def compte_a_rebours(n):\n    ",
+    "tests": [
+      {
+        "args": [
+          3
+        ],
+        "expected": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "args": [
+          1
+        ],
+        "expected": [
+          1
+        ]
+      },
+      {
+        "args": [
+          0
+        ],
+        "expected": []
+      }
+    ],
+    "solution": "def compte_a_rebours(n):\n    resultat = []\n    while n > 0:\n        resultat.append(n)\n        n -= 1\n    return resultat"
+  },
+  {
+    "id": "boucles_while_2",
+    "concept": "boucles_while",
+    "level": 2,
+    "prompt": "Écris une fonction nombre_de_chiffres(n) qui renvoie le nombre de chiffres d'un entier positif ou nul, avec des divisions par 10.",
+    "function_name": "nombre_de_chiffres",
+    "starter": "def nombre_de_chiffres(n):\n    ",
+    "tests": [
+      {
+        "args": [
+          0
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          7
+        ],
+        "expected": 1
+      },
+      {
+        "args": [
+          1234
+        ],
+        "expected": 4
+      }
+    ],
+    "solution": "def nombre_de_chiffres(n):\n    total = 1\n    while n >= 10:\n        n = n // 10\n        total += 1\n    return total"
+  },
+  {
+    "id": "boucles_while_3",
+    "concept": "boucles_while",
+    "level": 3,
+    "prompt": "Écris une fonction doublements(depart, objectif) qui renvoie combien de fois il faut doubler depart (> 0) pour atteindre au moins objectif.",
+    "function_name": "doublements",
+    "starter": "def doublements(depart, objectif):\n    ",
+    "tests": [
+      {
+        "args": [
+          1,
+          8
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          5,
+          5
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          3,
+          20
+        ],
+        "expected": 3
+      }
+    ],
+    "solution": "def doublements(depart, objectif):\n    total = 0\n    while depart < objectif:\n        depart *= 2\n        total += 1\n    return total"
+  },
+  {
+    "id": "chaines_1",
+    "concept": "chaines",
+    "level": 1,
+    "prompt": "Écris une fonction initiale(mot) qui renvoie la première lettre du mot en majuscule, et '' si le mot est vide.",
+    "function_name": "initiale",
+    "starter": "def initiale(mot):\n    ",
+    "tests": [
+      {
+        "args": [
+          "python"
+        ],
+        "expected": "P"
+      },
+      {
+        "args": [
+          "a"
+        ],
+        "expected": "A"
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": ""
+      }
+    ],
+    "solution": "def initiale(mot):\n    return mot[:1].upper()"
+  },
+  {
+    "id": "chaines_2",
+    "concept": "chaines",
+    "level": 2,
+    "prompt": "Écris une fonction compte_voyelles(texte) qui renvoie le nombre de voyelles (a, e, i, o, u, y), majuscules comprises.",
+    "function_name": "compte_voyelles",
+    "starter": "def compte_voyelles(texte):\n    ",
+    "tests": [
+      {
+        "args": [
+          "Bonjour"
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          "PYTHON"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": 0
+      }
+    ],
+    "solution": "def compte_voyelles(texte):\n    total = 0\n    for lettre in texte.lower():\n        if lettre in \"aeiouy\":\n            total += 1\n    return total"
+  },
+  {
+    "id": "chaines_3",
+    "concept": "chaines",
+    "level": 3,
+    "prompt": "Écris une fonction est_palindrome(phrase) qui renvoie True si la phrase se lit pareil dans les deux sens, sans tenir compte des espaces ni des majuscules.",
+    "function_name": "est_palindrome",
+    "starter": "def est_palindrome(phrase):\n    ",
+    "tests": [
+      {
+        "args": [
+          "Kayak"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "Esope reste ici et se repose"
+        ],
+        "expected": true
+      },
+      {
+        "args": [
+          "python"
+        ],
+        "expected": false
+      }
+    ],
+    "solution": "def est_palindrome(phrase):\n    propre = phrase.replace(\" \", \"\").lower()\n    return propre == propre[::-1]"
+  },
+  {
+    "id": "listes_1",
+    "concept": "listes",
+    "level": 1,
+    "prompt": "Écris une fonction dernier(elements) qui renvoie le dernier élément de la liste, ou None si elle est vide.",
+    "function_name": "dernier",
+    "starter": "def dernier(elements):\n    ",
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": 3
+      },
+      {
+        "args": [
+          [
+            "a"
+          ]
+        ],
+        "expected": "a"
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": null
+      }
+    ],
+    "solution": "def dernier(elements):\n    if not elements:\n        return None\n    return elements[-1]"
+  },
+  {
+    "id": "listes_2",
+    "concept": "listes",
+    "level": 2,
+    "prompt": "Écris une fonction positifs(nombres) qui renvoie une nouvelle liste avec seulement les nombres strictement positifs, dans le même ordre.",
+    "function_name": "positifs",
+    "starter": "def positifs(nombres):\n    ",
+    "tests": [
+      {
+        "args": [
+          [
+            3,
+            -1,
+            0,
+            5
+          ]
+        ],
+        "expected": [
+          3,
+          5
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            -2
+          ]
+        ],
+        "expected": []
+      }
+    ],
+    "solution": "def positifs(nombres):\n    return [n for n in nombres if n > 0]"
+  },
+  {
+    "id": "listes_3",
+    "concept": "listes",
+    "level": 3,
+    "prompt": "Écris une fonction sans_doublons(elements) qui renvoie la liste sans répétitions, en gardant l'ordre de première apparition.",
+    "function_name": "sans_doublons",
+    "starter": "def sans_doublons(elements):\n    ",
+    "tests": [
+      {
+        "args": [
+          [
+            1,
+            2,
+            1,
+            3,
+            2
+          ]
+        ],
+        "expected": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "args": [
+          []
+        ],
+        "expected": []
+      },
+      {
+        "args": [
+          [
+            "b",
+            "a",
+            "b"
+          ]
+        ],
+        "expected": [
+          "b",
+          "a"
+        ]
+      }
+    ],
+    "solution": "def sans_doublons(elements):\n    resultat = []\n    for element in elements:\n        if element not in resultat:\n            resultat.append(element)\n    return resultat"
+  },
+  {
+    "id": "dictionnaires_1",
+    "concept": "dictionnaires",
+    "level": 1,
+    "prompt": "Écris une fonction prix(catalogue, article) qui renvoie le prix de l'article dans le dictionnaire catalogue, ou 0 s'il est absent.",
+    "function_name": "prix",
+    "starter": "def prix(catalogue, article):\n    ",
+    "tests": [
+      {
+        "args": [
+          {
+            "pain": 2
+          },
+          "pain"
+        ],
+        "expected": 2
+      },
+      {
+        "args": [
+          {
+            "pain": 2
+          },
+          "lait"
+        ],
+        "expected": 0
+      },
+      {
+        "args": [
+          {},
+          "x"
+        ],
+        "expected": 0
+      }
+    ],
+    "solution": "def prix(catalogue, article):\n    return catalogue.get(article, 0)"
+  },
+  {
+    "id": "dictionnaires_2",
+    "concept": "dictionnaires",
+    "level": 2,
+    "prompt": "Écris une fonction compte_lettres(mot) qui renvoie un dictionnaire donnant le nombre d'apparitions de chaque lettre.",
+    "function_name": "compte_lettres",
+    "starter": "def compte_lettres(mot):\n    ",
+    "tests": [
+      {
+        "args": [
+          "abba"
+        ],
+        "expected": {
+          "a": 2,
+          "b": 2
+        }
+      },
+      {
+        "args": [
+          ""
+        ],
+        "expected": {}
+      },
+      {
+        "args": [
+          "zoo"
+        ],
+        "expected": {
+          "z": 1,
+          "o": 2
+        }
+      }
+    ],
+    "solution": "def compte_lettres(mot):\n    compte = {}\n    for lettre in mot:\n        compte[lettre] = compte.get(lettre, 0) + 1\n    return compte"
+  },
+  {
+    "id": "dictionnaires_3",
+    "concept": "dictionnaires",
+    "level": 3,
+    "prompt": "Écris une fonction meilleur(notes) qui reçoit un dictionnaire {nom: note} non vide et renvoie le nom qui a la meilleure note.",
+    "function_name": "meilleur",
+    "starter": "def meilleur(notes):\n    ",
+    "tests": [
+      {
+        "args": [
+          {
+            "Ana": 12,
+            "Bo": 17
+          }
+        ],
+        "expected": "Bo"
+      },
+      {
+        "args": [
+          {
+            "Ana": 9
+          }
+        ],
+        "expected": "Ana"
+      },
+      {
+        "args": [
+          {
+            "Al": 20,
+            "Cy": 3
+          }
+        ],
+        "expected": "Al"
+      }
+    ],
+    "solution": "def meilleur(notes):\n    gagnant = None\n    for nom, note in notes.items():\n        if gagnant is None or note > notes[gagnant]:\n            gagnant = nom\n    return gagnant"
+  }
+]

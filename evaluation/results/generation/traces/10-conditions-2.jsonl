@@ -1,0 +1,5 @@
+{"t": 0.0, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 15.295, "node": "create_exercise", "event": "rejected", "attempt": 1, "reason": "la solution contient une erreur de syntaxe : invalid syntax (<unknown>, line 4)", "exercise": {"prompt": "Écris une fonction est_pair_ou_impair(n) qui renvoie 'pair' si le nombre est pair, 'impair' sinon.\n\nTests attendus : \nest_pair_ou_impair(4) == 'pair'\nest_pair_ou_impair(7) == 'impair'\nest_pair_ou_impair(0) == 'pair'\nest_pair_ou_impair(-3) == 'impair'", "function_name": "est_pair_ou_impair", "solution": "def est_pair_ou_impair(n):\n    if n % 2 == 0:\n        return 'pair'\n    return 'impair'.", "tests": ["est_pair_ou_impair(4) == 'pair'", "est_pair_ou_impair(7) == 'impair'", "est_pair_ou_impair(0) == 'pair'", "est_pair_ou_impair(-3) == 'impair'"]}}
+{"t": 27.042, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 27.042, "node": "create_exercise", "event": "accepted", "attempt": 2}
+{"t": 27.042, "node": "skill", "event": "create_exercise", "status": "ok"}

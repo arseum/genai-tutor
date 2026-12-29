@@ -1,0 +1,6 @@
+{"t": 0.0, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 13.898, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 13.899, "node": "create_exercise", "event": "rejected", "attempt": 1, "reason": "Avec (3), résultat attendu : [3, 3, 3], obtenu : [3, 2, 1].", "exercise": {"prompt": "Écris une fonction `repetitions(n)` qui renvoie une liste contenant le nombre `n` répété `n` fois. Par exemple, `repetitions(3)` devrait retourner `[3, 3, 3]`.", "function_name": "repetitions", "solution": "def repetitions(n):\n    resultat = []\n    while n > 0:\n        resultat.append(n)\n        n -= 1\n    return resultat", "tests": ["repetitions(3) == [3, 3, 3]", "repetitions(1) == [1]", "repetitions(5) == [5, 5, 5, 5, 5]", "repetitions(0) == []"]}}
+{"t": 32.464, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 32.464, "node": "create_exercise", "event": "accepted", "attempt": 2}
+{"t": 32.464, "node": "skill", "event": "create_exercise", "status": "ok"}

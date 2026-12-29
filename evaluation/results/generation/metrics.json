@@ -1,0 +1,21 @@
+{
+  "essais": 30,
+  "valides": 28,
+  "valides_du_premier_coup": 21,
+  "replis": 2,
+  "tentatives_llm": 43,
+  "tentatives_moyennes": 1.43,
+  "latence_moyenne": 20.71,
+  "latence_mediane": 14.09,
+  "latence_max": 80.42,
+  "valides_par_niveau": {
+    "1": 13,
+    "2": 7,
+    "3": 8
+  },
+  "essais_par_niveau": {
+    "1": 14,
+    "2": 8,
+    "3": 8
+  }
+}

@@ -1,0 +1,19 @@
+{"t": 0.03, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 5.323, "node": "llm", "event": "fallback", "reason": "la réponse donnait la solution"}
+{"t": 5.324, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 5.324, "node": "baseline", "event": "graded", "exercise_id": "return_vs_print_1", "answer": "def double(n):\n    print(n * 2)", "passed": false, "error_tag": "print_instead_of_return", "feedback_origin": "repli"}
+{"t": 5.365, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 5.365, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 5.365, "node": "baseline", "event": "graded", "exercise_id": "return_vs_print_2", "answer": "def perimetre(largeur, hauteur):\n    return 2 * (largeur + hauteur)", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 5.399, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 5.399, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 5.399, "node": "baseline", "event": "graded", "exercise_id": "return_vs_print_3", "answer": "def moyenne_arrondie(a, b, c):\n    total = a + b + c\n    return round(total / 3)", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 5.43, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 5.43, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 5.43, "node": "baseline", "event": "graded", "exercise_id": "variables_types_1", "answer": "def somme_texte(a, b):\n    return int(a) + int(b)", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 5.465, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 5.465, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 5.465, "node": "baseline", "event": "graded", "exercise_id": "variables_types_2", "answer": "def etiquette(nom, age):\n    return nom + \" (\" + str(age) + \" ans)\"", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}
+{"t": 5.507, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 5.508, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 5.508, "node": "baseline", "event": "graded", "exercise_id": "variables_types_3", "answer": "def heures_minutes(total):\n    return [total // 60, total % 60]", "passed": true, "error_tag": null, "feedback_origin": "gabarit"}

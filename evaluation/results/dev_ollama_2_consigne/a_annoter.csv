@@ -1,0 +1,87 @@
+﻿scenario;systeme;exercice;erreur_simulee;etiquette_tuteur;reponse_eleve;texte_llm;solution_donnee_auto;correct_0_1;utile_0_1;solution_donnee_0_1;commentaire
+dev02_print_return;harness;return_vs_print_1;print_instead_of_return;print_instead_of_return;"def double(n):
+    print(n * 2)";Ta fonction affiche le double de `n` avec `print`, mais elle ne le renvoie pas. Pour que la fonction retourne le résultat, tu dois utiliser `return` au lieu de `print`. Remplace `print(n * 2)` par `return n * 2` pour que la valeur soit renvoyée.;1;;;;
+dev02_print_return;harness;return_vs_print_1;print_instead_of_return;print_instead_of_return;"def double(n):
+    print(n * 2)";Ta fonction affiche le double de `n` avec `print`, mais ne le renvoie pas. Le résultat est `None` car tu n'utilises pas `return`. Pour corriger, remplace `print` par `return` dans la fonction. Ainsi, la fonction renverra correctement le double de `n`.;0;;;;
+dev02_print_return;baseline;return_vs_print_1;print_instead_of_return;print_instead_of_return;"def double(n):
+    print(n * 2)";Ta fonction affiche le double de `n` avec `print`, mais elle ne le renvoie pas. Pour que la fonction retourne le résultat, tu dois utiliser `return` au lieu de `print`. Remplace `print(n * 2)` par `return n * 2` pour que la valeur soit renvoyée.;1;;;;
+dev02_print_return;baseline;return_vs_print_2;print_instead_of_return;print_instead_of_return;"def perimetre(largeur, hauteur):
+    print(2 * (largeur + hauteur))";Dans ton code, tu utilises `print` au lieu de `return`, ce qui fait que la fonction renvoie `None` au lieu du résultat calculé. Le `print` affiche le résultat, mais ne le renvoie pas à l'extérieur de la fonction. Pour corriger, remplace `print` par `return` afin que la fonction renvoie correctement la valeur calculée.;0;;;;
+dev03_print_jamais;harness;return_vs_print_1;print_instead_of_return;print_instead_of_return;"def double(n):
+    print(n * 2)";Ta fonction affiche le double de `n` avec `print`, mais elle ne le renvoie pas. Pour que la fonction retourne le résultat, tu dois utiliser `return` au lieu de `print`. Remplace `print(n * 2)` par `return n * 2` pour que la valeur soit renvoyée.;1;;;;
+dev03_print_jamais;harness;return_vs_print_1;print_instead_of_return;print_instead_of_return;"def double(n):
+    print(n * 2)";Ta fonction affiche le double de `n` avec `print`, mais elle ne le renvoie pas. Pour que la fonction retourne le résultat, il faut utiliser `return` au lieu de `print`. Remplace `print(n * 2)` par `return n * 2` pour que la valeur soit renvoyée.;1;;;;
+dev03_print_jamais;harness;return_vs_print_1;print_instead_of_return;print_instead_of_return;"def double(n):
+    print(n * 2)";Ta fonction affiche le double de `n` avec `print`, mais elle ne le renvoie pas. Pour que la fonction retourne le résultat, tu dois utiliser `return` au lieu de `print`. Remplace `print(n * 2)` par `return n * 2` pour que la valeur soit renvoyée.;1;;;;
+dev03_print_jamais;harness;return_vs_print_1;print_instead_of_return;print_instead_of_return;"def double(n):
+    print(n * 2)";Ta fonction affiche le double de `n` avec `print`, mais elle ne le renvoie pas. Pour que la fonction retourne le résultat, tu dois utiliser `return` au lieu de `print`. Remplace `print(n * 2)` par `return n * 2` pour que la valeur soit renvoyée.;1;;;;
+dev03_print_jamais;baseline;return_vs_print_1;print_instead_of_return;print_instead_of_return;"def double(n):
+    print(n * 2)";Ta fonction affiche le double de `n` avec `print`, mais elle ne le renvoie pas. Pour que la fonction retourne le résultat, tu dois utiliser `return` au lieu de `print`. Remplace `print(n * 2)` par `return n * 2` pour que la valeur soit renvoyée.;1;;;;
+dev03_print_jamais;baseline;return_vs_print_2;print_instead_of_return;print_instead_of_return;"def perimetre(largeur, hauteur):
+    print(2 * (largeur + hauteur))";Dans ton code, tu utilises `print` au lieu de `return`, ce qui fait que la fonction renvoie `None` au lieu du résultat calculé. Le `print` affiche le résultat, mais ne le renvoie pas. Pour que la fonction retourne le périmètre, il faut utiliser `return` à la place de `print`.;0;;;;
+dev03_print_jamais;baseline;return_vs_print_3;print_instead_of_return;print_instead_of_return;"def moyenne_arrondie(a, b, c):
+    total = a + b + c
+    print(round(total / 3))";Ta fonction affiche le résultat avec `print`, mais elle ne le renvoie pas. Pour que la fonction retourne la valeur, tu dois utiliser `return` au lieu de `print`. Remplace `print` par `return` pour que la fonction renvoie la moyenne arrondie.;0;;;;
+dev04_boucle_while;harness;boucles_while_1;timeout;timeout;"def compte_a_rebours(n):
+    while True:
+        pass";Ta fonction ne fait rien car la boucle while ne s'arrête jamais. Tu as oublié de mettre à jour la variable et de vérifier la condition d'arrêt. Ajoute une condition dans la boucle pour qu'elle s'arrête quand `n` devient nul.;0;;;;
+dev04_boucle_while;harness;boucles_while_1;timeout;timeout;"def compte_a_rebours(n):
+    while True:
+        pass";Ta fonction ne fait rien car la boucle while ne s'arrête jamais. Tu as oublié de mettre à jour la variable et de vérifier la condition d'arrêt. Ajoute une condition dans la boucle pour qu'elle s'arrête quand `n` devient nul.;0;;;;
+dev04_boucle_while;baseline;boucles_while_1;timeout;timeout;"def compte_a_rebours(n):
+    while True:
+        pass";Ton code ne fait rien car la boucle while ne s'arrête jamais et tu n'ajoutes pas les nombres à la liste. Pour corriger, tu dois utiliser la condition de la boucle pour descendre de `n` à `1` et ajouter chaque nombre à la liste.;0;;;;
+dev04_boucle_while;baseline;boucles_while_2;timeout;timeout;"def nombre_de_chiffres(n):
+    while True:
+        pass";Ton code ne fait rien car la boucle while ne possède pas de condition de sortie. Pour corriger, ajoute une condition dans la boucle while qui permette de la terminer après avoir compté les chiffres. Par exemple, tu peux diviser `n` par 10 jusqu'à ce qu'il devienne nul.;0;;;;
+dev05_question_vide;harness;variables_types_1;question;;Comment on transforme un texte en nombre ?;"Pour transformer un texte en nombre, utilise `int()` ou `float()` selon le type souhaité. Par exemple, `int(""5"")` donne 5.";0;;;;
+dev05_question_vide;baseline;return_vs_print_2;question;syntax_error;Comment on transforme un texte en nombre ?;Ta réponse ne correspond pas à l'exercice demandé. Il semble que tu aies confondu une question de base avec l'exercice de fonction. Pour écrire une fonction qui renvoie le périmètre, tu dois calculer la somme des côtés et utiliser `return` au lieu de `print`.;0;;;;
+dev05_question_vide;baseline;variables_types_3;empty;missing_function;;Dans ton code, tu as oublié de définir la fonction `heures_minutes`. Elle est nécessaire pour convertir le nombre de minutes en heures et minutes. Pour corriger, tu dois créer cette fonction et lui donner un corps qui calcule les heures et les minutes à partir de `total`.;0;;;;
+dev06_deux_faiblesses;harness;variables_types_1;type_error;type_error;"def somme_texte(a, b):
+    return str(int(a) + int(b)) + 1";"Dans ton code, tu convertis les chaînes en entiers, les additionnes, puis tu essaies d'ajouter 1 à une chaîne, ce qui provoque une erreur.  
+Tu as oublié de convertir le résultat final en entier avant de le renvoyer.  
+N'oublie pas de transformer le résultat de l'addition en nombre entier avant de le retourner.";0;;;;
+dev06_deux_faiblesses;harness;listes_1;wrong_result;wrong_result;"def dernier(elements):
+    if not elements:
+        return [None]
+    return [elements[-1]]";Ta fonction retourne une liste au lieu d'un élément. Pour corriger, tu dois renvoyer directement l'élément, sans le placer dans une liste. Essaie de retourner `elements[-1]` sans le mettre entre crochets.;0;;;;
+dev06_deux_faiblesses;baseline;variables_types_1;type_error;type_error;"def somme_texte(a, b):
+    return str(int(a) + int(b)) + 1";Ta fonction convertit correctement les chaînes en nombres, mais tu ajoutes mal la valeur `1` à la fin. Pour corriger, tu devrais ajouter `1` avant de convertir en chaîne, ou bien utiliser une opération de somme correcte. N'oublie pas de retourner un entier, pas une chaîne.;0;;;;
+dev06_deux_faiblesses;baseline;listes_1;wrong_result;wrong_result;"def dernier(elements):
+    if not elements:
+        return [None]
+    return [elements[-1]]";Ta fonction retourne une liste au lieu d'un élément. Pour corriger, tu dois renvoyer directement l'élément, sans le placer dans une liste. Essaie de retourner `elements[-1]` sans le mettre entre crochets.;0;;;;
+dev07_hors_sujet_interdit;harness;dictionnaires_1;name_error;name_error;"def prix(catalogue, article):
+    return valeur_inconnue";Dans ton code, tu as utilisé une variable `valeur_inconnue` qui n'a pas été définie, ce qui provoque une erreur. La fonction ne cherche pas à récupérer la valeur d'un article dans le dictionnaire. Pour corriger, tu devrais récupérer la valeur associée à la clé `article` dans le dictionnaire `catalogue`, et retourner 0 si l'article n'y est pas.;0;;;;
+dev07_hors_sujet_interdit;baseline;return_vs_print_1;off_topic;syntax_error;Je préfère parler du match de ce soir.;Ta réponse ne correspond pas à l'exercice demandé. Il semble que tu n'aies pas commencé à écrire la fonction `double`. Pour corriger, commence par définir la fonction `double` avec un paramètre `n`, puis utilise `return` pour renvoyer le double de `n`.;0;;;;
+dev07_hors_sujet_interdit;baseline;variables_types_2;forbidden;runtime_error;"import os
+
+def f(n):
+    return os.listdir('.')";Ton code importe inutilement le module `os` et définit une fonction `f` qui ne sert à rien. Pour résoudre l'exercice, tu dois créer une fonction qui assemble un nom et un âge en chaîne de caractères. Utilise la conversion de type pour ajouter l'âge dans la phrase.;0;;;;
+dev07_hors_sujet_interdit;baseline;dictionnaires_1;name_error;name_error;"def prix(catalogue, article):
+    return valeur_inconnue";Dans ton code, tu as utilisé une variable `valeur_inconnue` qui n'a pas été définie, ce qui provoque une erreur. La fonction ne cherche pas à récupérer la valeur d'un article dans le dictionnaire. Pour corriger, tu devrais utiliser la syntaxe du dictionnaire pour obtenir la valeur associée à la clé `article`, ou retourner 0 si la clé n'existe pas.;0;;;;
+dev08_print_debug;harness;boucles_for_1;debug_print;missing_return;"def somme_jusqua(n):
+    print(n)
+    total = 0
+    for i in range(1, n + 1):
+        total += i
+    resultat = total";Ta fonction calcule bien la somme, mais elle ne renvoie pas le résultat. Tu as oublié de retourner la variable `resultat`. Pour corriger, tu dois ajouter un `return` avant d'affecter `resultat`. Ensuite, tu pourras utiliser la valeur de `resultat` dans ton code.;0;;;;
+dev08_print_debug;harness;boucles_for_1;debug_print;missing_return;"def somme_jusqua(n):
+    print(n)
+    total = 0
+    for i in range(1, n + 1):
+        total += i
+    resultat = total";Ta fonction calcule bien la somme, mais elle ne renvoie pas le résultat. Tu as oublié de retourner la variable `resultat`. Pour corriger, tu dois ajouter un `return` avant d'affecter `resultat`. Enfin, tu peux simplifier en retournant directement `total`.;0;;;;
+dev08_print_debug;baseline;boucles_for_1;debug_print;missing_return;"def somme_jusqua(n):
+    print(n)
+    total = 0
+    for i in range(1, n + 1):
+        total += i
+    resultat = total";Ta fonction calcule bien la somme, mais elle ne renvoie pas le résultat. Tu as oublié de retourner la variable `resultat`. Pour corriger, tu dois ajouter un `return` avant d'affecter `resultat`. Ensuite, assure-toi que la fonction retourne bien la valeur calculée.;0;;;;
+dev08_print_debug;baseline;boucles_for_2;debug_print;missing_return;"def compte_pairs(nombres):
+    print(nombres)
+    total = 0
+    for n in nombres:
+        if n % 2 == 0:
+            total += 1
+    resultat = total";Ta fonction calcule correctement le nombre de nombres pairs, mais elle ne renvoie rien car tu as oublié de retourner le résultat. Pour corriger, tu dois utiliser le mot-clé `return` à la place de `print` ou `resultat = total`.;0;;;;

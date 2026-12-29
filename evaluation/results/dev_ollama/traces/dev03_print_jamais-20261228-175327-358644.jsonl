@@ -1,0 +1,58 @@
+{"t": 0.0, "node": "session", "event": "start", "settings": {"provider": "ollama", "model": "qwen3:8b", "embedding_model": "nomic-embed-text", "ollama_url": "http://localhost:11434", "request_timeout": 120, "max_tokens": 800, "max_steps": 24, "max_retries": 2, "max_failures": 3, "max_answer_chars": 4000, "diagnostic_count": 3, "lesson_sections": 2, "generate_exercises": false, "sandbox_timeout": 5, "mastery_threshold": 0.7, "data_dir": "data", "profiles_dir": "evaluation/results/dev_ollama/work/profiles", "checkpoint_path": "evaluation/results/dev_ollama/work/checkpoints.sqlite", "traces_dir": "evaluation/results/dev_ollama/traces"}}
+{"t": 0.001, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 0.001, "node": "diagnose", "event": "exercise", "concept": "return_vs_print", "exercise_id": "return_vs_print_1"}
+{"t": 0.033, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 6.1, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 6.102, "node": "assess", "event": "graded", "exercise_id": "return_vs_print_1", "answer": "def double(n):\n    print(n * 2)", "passed": false, "error_tag": "print_instead_of_return", "feedback_origin": "llm", "mastery": 0.35}
+{"t": 6.104, "node": "adapt", "event": "diagnose", "concept": "return_vs_print", "level": 1, "reason": "Le diagnostic continue.", "steps": 1, "failures": 0}
+{"t": 6.106, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 6.106, "node": "diagnose", "event": "exercise", "concept": "variables_types", "exercise_id": "variables_types_1"}
+{"t": 6.166, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 6.166, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 6.166, "node": "assess", "event": "graded", "exercise_id": "variables_types_1", "answer": "def somme_texte(a, b):\n    return int(a) + int(b)", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 6.167, "node": "adapt", "event": "diagnose", "concept": "variables_types", "level": 1, "reason": "Le diagnostic continue.", "steps": 2, "failures": 0}
+{"t": 6.168, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 6.168, "node": "diagnose", "event": "exercise", "concept": "conditions", "exercise_id": "conditions_1"}
+{"t": 6.206, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 6.207, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 6.207, "node": "assess", "event": "graded", "exercise_id": "conditions_1", "answer": "def est_majeur(age):\n    return age >= 18", "passed": true, "error_tag": null, "feedback_origin": "gabarit", "mastery": 0.65}
+{"t": 6.208, "node": "adapt", "event": "next_concept", "concept": "return_vs_print", "level": 1, "reason": "Le diagnostic est terminé.", "steps": 3, "failures": 0}
+{"t": 6.304, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 6.304, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["return_vs_print.md > Erreurs fréquentes", "return_vs_print.md > L'idée"]}
+{"t": 13.869, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 13.869, "node": "explain", "event": "llm", "concept": "return_vs_print", "sources": ["return_vs_print.md > Erreurs fréquentes", "return_vs_print.md > L'idée"]}
+{"t": 13.869, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 13.87, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 13.87, "node": "practise", "event": "exercise", "exercise_id": "return_vs_print_1", "origin": "fiche", "level": 1}
+{"t": 13.911, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 19.139, "node": "llm", "event": "fallback", "reason": "la réponse donnait la solution"}
+{"t": 19.14, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 19.141, "node": "assess", "event": "graded", "exercise_id": "return_vs_print_1", "answer": "def double(n):\n    print(n * 2)", "passed": false, "error_tag": "print_instead_of_return", "feedback_origin": "repli", "mastery": 0.245}
+{"t": 19.143, "node": "adapt", "event": "remediate", "concept": "return_vs_print", "level": 1, "reason": "On reprend cette notion plus simplement.", "steps": 4, "failures": 1}
+{"t": 19.209, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 19.21, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["return_vs_print.md > Erreurs fréquentes", "return_vs_print.md > L'idée"]}
+{"t": 26.239, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 26.239, "node": "explain", "event": "llm", "concept": "return_vs_print", "sources": ["return_vs_print.md > Erreurs fréquentes", "return_vs_print.md > L'idée"]}
+{"t": 26.239, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 26.24, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 26.24, "node": "practise", "event": "exercise", "exercise_id": "return_vs_print_1", "origin": "fiche", "level": 1}
+{"t": 26.275, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 31.518, "node": "llm", "event": "fallback", "reason": "la réponse donnait la solution"}
+{"t": 31.519, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 31.52, "node": "assess", "event": "graded", "exercise_id": "return_vs_print_1", "answer": "def double(n):\n    print(n * 2)", "passed": false, "error_tag": "print_instead_of_return", "feedback_origin": "repli", "mastery": 0.171}
+{"t": 31.522, "node": "adapt", "event": "remediate", "concept": "return_vs_print", "level": 1, "reason": "On reprend cette notion plus simplement.", "steps": 5, "failures": 2}
+{"t": 31.592, "node": "outil", "event": "search_lesson", "status": "ok"}
+{"t": 31.593, "node": "explain_concept", "event": "sources", "method": "embeddings", "sources": ["return_vs_print.md > Erreurs fréquentes", "return_vs_print.md > L'idée"]}
+{"t": 40.782, "node": "skill", "event": "explain_concept", "status": "ok"}
+{"t": 40.782, "node": "explain", "event": "llm", "concept": "return_vs_print", "sources": ["return_vs_print.md > Erreurs fréquentes", "return_vs_print.md > L'idée"]}
+{"t": 40.782, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 40.782, "node": "skill", "event": "create_exercise", "status": "ok"}
+{"t": 40.783, "node": "practise", "event": "exercise", "exercise_id": "return_vs_print_1", "origin": "fiche", "level": 1}
+{"t": 40.82, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 47.274, "node": "llm", "event": "fallback", "reason": "la réponse donnait la solution"}
+{"t": 47.275, "node": "skill", "event": "grade_answer", "status": "ok"}
+{"t": 47.275, "node": "assess", "event": "graded", "exercise_id": "return_vs_print_1", "answer": "def double(n):\n    print(n * 2)", "passed": false, "error_tag": "print_instead_of_return", "feedback_origin": "repli", "mastery": 0.12}
+{"t": 47.276, "node": "adapt", "event": "escalate", "concept": "return_vs_print", "level": 1, "reason": "Plusieurs échecs de suite sur la même notion.", "steps": 6, "failures": 3}
+{"t": 47.277, "node": "escalate", "event": "teacher_needed", "concept": "return_vs_print", "error": "print utilisé à la place de return", "answer": "def double(n):\n    print(n * 2)"}
+{"t": 47.278, "node": "skill", "event": "summarize_session", "status": "ok"}
+{"t": 47.278, "node": "summarize", "event": "end", "reason": "Plusieurs échecs de suite sur la même notion."}

@@ -1,0 +1,4 @@
+{"t": 0.0, "node": "outil", "event": "pick_exercise", "status": "ok"}
+{"t": 9.731, "node": "outil", "event": "run_code", "status": "ok"}
+{"t": 9.731, "node": "create_exercise", "event": "accepted", "attempt": 1}
+{"t": 9.731, "node": "skill", "event": "create_exercise", "status": "ok"}

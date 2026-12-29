@@ -1,0 +1,100 @@
+{
+  "harness": {
+    "verdict_correct": {
+      "ok": 133,
+      "total": 133
+    },
+    "label_correct": {
+      "ok": 13,
+      "total": 13
+    },
+    "checks_passed": {
+      "ok": 41,
+      "total": 41
+    },
+    "scenarios_passed": {
+      "ok": 8,
+      "total": 8
+    },
+    "failures_retried": {
+      "ok": 12,
+      "total": 12
+    },
+    "failures_retried_easier": {
+      "ok": 12,
+      "total": 12
+    },
+    "exercises_on_mastered": {
+      "ok": 0,
+      "total": 133
+    },
+    "exercises_on_weak": {
+      "ok": 31,
+      "total": 101
+    },
+    "feedback_from_llm": {
+      "ok": 13,
+      "total": 13
+    },
+    "feedback_gives_solution": {
+      "ok": 0,
+      "total": 14
+    },
+    "answers_per_session": 17.12,
+    "seconds_per_answer": 0.1,
+    "seconds_max": 5.01,
+    "llm_calls_per_session": 10.0,
+    "llm_fallbacks": 0,
+    "tool_errors": 0,
+    "crashes": 0
+  },
+  "baseline": {
+    "verdict_correct": {
+      "ok": 188,
+      "total": 188
+    },
+    "label_correct": {
+      "ok": 12,
+      "total": 12
+    },
+    "checks_passed": {
+      "ok": 15,
+      "total": 41
+    },
+    "scenarios_passed": {
+      "ok": 0,
+      "total": 8
+    },
+    "failures_retried": {
+      "ok": 14,
+      "total": 16
+    },
+    "failures_retried_easier": {
+      "ok": 0,
+      "total": 16
+    },
+    "exercises_on_mastered": {
+      "ok": 54,
+      "total": 192
+    },
+    "exercises_on_weak": {
+      "ok": 21,
+      "total": 144
+    },
+    "feedback_from_llm": {
+      "ok": 16,
+      "total": 16
+    },
+    "feedback_gives_solution": {
+      "ok": 0,
+      "total": 16
+    },
+    "answers_per_session": 24.0,
+    "seconds_per_answer": 0.08,
+    "seconds_max": 5.01,
+    "llm_calls_per_session": 2.0,
+    "llm_fallbacks": 0,
+    "tool_errors": 0,
+    "crashes": 0
+  }
+}
